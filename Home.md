@@ -4,4 +4,4 @@
 
 HW - schematic and design files (BOM, Gerbers ...)
 
-HDL - 5 line test for Digilent Genesys-2 Demo Board 
+HDL - DVI-D 5 lane mode test design for Digilent's Genesys-2 Demo Board 
