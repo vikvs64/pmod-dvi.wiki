@@ -4,6 +4,7 @@
 ## This is PMOD DVI-D adapter for FPGA boards
 Tested in 1920x1080@120Hz mode with Digilent Genesys-2 Board
 Fpga test based on Will Green's Verilog [code](https://projectf.io/posts/video-timings-vga-720p-1080p/) 
+This code also avaliable on GitHub: [projf project](https://github.com/projf/display_controller)
 
 HW - schematic and design files (BOM, Gerbers ...)
 
