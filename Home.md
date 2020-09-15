@@ -1,7 +1,8 @@
 
-# Welcome to the pmod-dvi project
+# Welcome to the pmod-dvi open source project
 
-## This is PMOD DVI-D adapter for FPGA boards open source project
+## This is PMOD DVI-D adapter for FPGA boards
+Tested in 1920x1080@120Hz mode with Digilent Genesys-2 Board
 
 HW - schematic and design files (BOM, Gerbers ...)
 
