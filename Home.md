@@ -1,4 +1,4 @@
-# Welcome to the pmod-dvi wiki!
+# Welcome to the pmod-dvi project
 
 ## This opensource project contains PMOD DVI-D adapter for FPGA boards:
 
