@@ -13,4 +13,6 @@ HDL - DVI-D double link 1920x1080@120Hz test design for Digilent's Genesys-2 Dem
 
 ![Pmod](https://sun9-19.userapi.com/lJABHna3XnO251A42YIZ7UI4XFg6BQ4IS8AV-g/YB6YQnWc-vQ.jpg)
 
-![](https://sun9-51.userapi.com/A_6SeAnN9amVD-BJ6gjDMtnxZ7uyb1VtZE_yzw/Y6hmEO9gpjQ.jpg)
+![Genasys-2 Board with PMOD connected](https://sun9-26.userapi.com/MCg1thAKK_8LVEF5P7qgzEI2PYlSoOSM5ItUgQ/Lyn5n4iufm4.jpg)
+
+![1920x1080@120Hz picture](https://sun9-31.userapi.com/HRYqzAty0yPVy0ghra4QcLCRQcfZpoB6jqmeYw/CPY6ErlLppE.jpg)
