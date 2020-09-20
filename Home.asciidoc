@@ -10,7 +10,7 @@ Project structure
 
     HW - schematic and design files (BOM, Gerbers ...)
 
-    HDL - DVI-D double link 1920x1080@120Hz mode test design Verilog source files for Digilent's Genesys-2 Demo Board 
+    HDL - Double link 1920x1080@120Hz mode test design Verilog source files for Genesys-2 Demo Board 
 
 
 ![Pmod](https://sun9-19.userapi.com/lJABHna3XnO251A42YIZ7UI4XFg6BQ4IS8AV-g/YB6YQnWc-vQ.jpg)
